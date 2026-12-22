@@ -1,0 +1,10 @@
+name: ara3815
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Scene Voice Audit — accessibility evaluator for audio description with a local checklist and exportable report (ARA 3815, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3815:
+    main: src/main.cr
